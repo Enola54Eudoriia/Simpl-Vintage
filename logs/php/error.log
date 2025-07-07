@@ -1,0 +1,730 @@
+[27-Jan-2025 21:19:39 UTC] WordPress database error Table 'wp_e_events' already exists for query CREATE TABLE `wp_e_events` (
+			id bigint(20) unsigned auto_increment primary key,
+			event_data text null,
+			created_at datetime not null
+		) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci; made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, Elementor\Plugin->init, Elementor\Plugin->init_components, Elementor\Core\Admin\Admin->__construct, Elementor\Plugin->init_common, Elementor\Core\Common\App->init_components, Elementor\Core\Common\Modules\EventTracker\Module->__construct, Elementor\Core\Common\Modules\EventTracker\DB->__construct, Elementor\Core\Common\Modules\EventTracker\DB->create_table
+[27-Jan-2025 21:19:39 UTC] WordPress database error Duplicate key name 'created_at_index' for query ALTER TABLE wp_e_events
+    		ADD INDEX `created_at_index` (`created_at`)
+		 made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, Elementor\Plugin->init, Elementor\Plugin->init_components, Elementor\Core\Admin\Admin->__construct, Elementor\Plugin->init_common, Elementor\Core\Common\App->init_components, Elementor\Core\Common\Modules\EventTracker\Module->__construct, Elementor\Core\Common\Modules\EventTracker\DB->__construct, Elementor\Core\Common\Modules\EventTracker\DB->add_indexes
+[27-Jan-2025 21:19:49 UTC] WordPress database error Table 'local.wp_wc_webhooks' doesn't exist for query SELECT webhook_id
+				FROM wp_wc_webhooks
+				WHERE 1=1
+				AND `status` = 'active'
+				
+				
+				
+				
+				
+				
+				ORDER BY webhook_id DESC made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WooCommerce->init, WooCommerce->load_webhooks, wc_load_webhooks, WC_Data_Store->__call, WC_Webhook_Data_Store->get_webhooks_ids, WC_Webhook_Data_Store->search_webhooks
+[27-Jan-2025 21:19:49 UTC] WordPress database error Table 'local.wp_wc_webhooks' doesn't exist for query SELECT webhook_id
+				FROM wp_wc_webhooks
+				WHERE 1=1
+				AND `status` = 'active'
+				
+				
+				
+				
+				
+				
+				ORDER BY webhook_id DESC made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WooCommerce->init, WooCommerce->load_webhooks, wc_load_webhooks, WC_Data_Store->__call, WC_Webhook_Data_Store->get_webhooks_ids, WC_Webhook_Data_Store->search_webhooks
+[27-Jan-2025 21:19:49 UTC] WordPress database error Table 'local.wp_woocommerce_attribute_taxonomies' doesn't exist for query SELECT * FROM wp_woocommerce_attribute_taxonomies WHERE attribute_name != '' ORDER BY attribute_name ASC; made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Post_Types::register_taxonomies, wc_get_attribute_taxonomies
+[27-Jan-2025 21:19:49 UTC] WordPress database error Table 'local.wp_woocommerce_attribute_taxonomies' doesn't exist for query SELECT * FROM wp_woocommerce_attribute_taxonomies WHERE attribute_name != '' ORDER BY attribute_name ASC; made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Post_Types::register_taxonomies, wc_get_attribute_taxonomies
+[27-Jan-2025 21:19:49 UTC] WordPress database error Table 'wp_woocommerce_sessions' already exists for query 
+CREATE TABLE wp_woocommerce_sessions (
+  session_id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  session_key char(32) NOT NULL,
+  session_value longtext NOT NULL,
+  session_expiry bigint(20) unsigned NOT NULL,
+  PRIMARY KEY  (session_id),
+  UNIQUE KEY session_key (session_key)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:49 UTC] WordPress database error Table 'wp_woocommerce_api_keys' already exists for query 
+CREATE TABLE wp_woocommerce_api_keys (
+  key_id bigint(20) unsigned NOT NULL auto_increment,
+  user_id bigint(20) unsigned NOT NULL,
+  description varchar(200) NULL,
+  permissions varchar(10) NOT NULL,
+  consumer_key char(64) NOT NULL,
+  consumer_secret char(43) NOT NULL,
+  nonces longtext NULL,
+  truncated_key char(7) NOT NULL,
+  last_access datetime NULL default null,
+  PRIMARY KEY  (key_id),
+  KEY consumer_key (consumer_key),
+  KEY consumer_secret (consumer_secret)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:49 UTC] WordPress database error Table 'wp_woocommerce_attribute_taxonomies' already exists for query 
+CREATE TABLE wp_woocommerce_attribute_taxonomies (
+  attribute_id bigint(20) unsigned NOT NULL auto_increment,
+  attribute_name varchar(200) NOT NULL,
+  attribute_label varchar(200) NULL,
+  attribute_type varchar(20) NOT NULL,
+  attribute_orderby varchar(20) NOT NULL,
+  attribute_public int(1) NOT NULL DEFAULT 1,
+  PRIMARY KEY  (attribute_id),
+  KEY attribute_name (attribute_name(20))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:49 UTC] WordPress database error Table 'wp_woocommerce_downloadable_product_permissions' already exists for query 
+CREATE TABLE wp_woocommerce_downloadable_product_permissions (
+  permission_id bigint(20) unsigned NOT NULL auto_increment,
+  download_id varchar(36) NOT NULL,
+  product_id bigint(20) unsigned NOT NULL,
+  order_id bigint(20) unsigned NOT NULL DEFAULT 0,
+  order_key varchar(200) NOT NULL,
+  user_email varchar(200) NOT NULL,
+  user_id bigint(20) unsigned NULL,
+  downloads_remaining varchar(9) NULL,
+  access_granted datetime NOT NULL default '0000-00-00 00:00:00',
+  access_expires datetime NULL default null,
+  download_count bigint(20) unsigned NOT NULL DEFAULT 0,
+  PRIMARY KEY  (permission_id),
+  KEY download_order_key_product (product_id,order_id,order_key(16),download_id),
+  KEY download_order_product (download_id,order_id,product_id),
+  KEY order_id (order_id),
+  KEY user_order_remaining_expires (user_id,order_id,downloads_remaining,access_expires)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_order_items' already exists for query 
+CREATE TABLE wp_woocommerce_order_items (
+  order_item_id bigint(20) unsigned NOT NULL auto_increment,
+  order_item_name text NOT NULL,
+  order_item_type varchar(200) NOT NULL DEFAULT '',
+  order_id bigint(20) unsigned NOT NULL,
+  PRIMARY KEY  (order_item_id),
+  KEY order_id (order_id)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_order_itemmeta' already exists for query 
+CREATE TABLE wp_woocommerce_order_itemmeta (
+  meta_id bigint(20) unsigned NOT NULL auto_increment,
+  order_item_id bigint(20) unsigned NOT NULL,
+  meta_key varchar(255) default NULL,
+  meta_value longtext NULL,
+  PRIMARY KEY  (meta_id),
+  KEY order_item_id (order_item_id),
+  KEY meta_key (meta_key(32))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_tax_rates' already exists for query 
+CREATE TABLE wp_woocommerce_tax_rates (
+  tax_rate_id bigint(20) unsigned NOT NULL auto_increment,
+  tax_rate_country varchar(2) NOT NULL DEFAULT '',
+  tax_rate_state varchar(200) NOT NULL DEFAULT '',
+  tax_rate varchar(8) NOT NULL DEFAULT '',
+  tax_rate_name varchar(200) NOT NULL DEFAULT '',
+  tax_rate_priority bigint(20) unsigned NOT NULL,
+  tax_rate_compound int(1) NOT NULL DEFAULT 0,
+  tax_rate_shipping int(1) NOT NULL DEFAULT 1,
+  tax_rate_order bigint(20) unsigned NOT NULL,
+  tax_rate_class varchar(200) NOT NULL DEFAULT '',
+  PRIMARY KEY  (tax_rate_id),
+  KEY tax_rate_country (tax_rate_country),
+  KEY tax_rate_state (tax_rate_state(2)),
+  KEY tax_rate_class (tax_rate_class(10)),
+  KEY tax_rate_priority (tax_rate_priority)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_tax_rate_locations' already exists for query 
+CREATE TABLE wp_woocommerce_tax_rate_locations (
+  location_id bigint(20) unsigned NOT NULL auto_increment,
+  location_code varchar(200) NOT NULL,
+  tax_rate_id bigint(20) unsigned NOT NULL,
+  location_type varchar(40) NOT NULL,
+  PRIMARY KEY  (location_id),
+  KEY tax_rate_id (tax_rate_id),
+  KEY location_type_code (location_type(10),location_code(20))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_shipping_zones' already exists for query 
+CREATE TABLE wp_woocommerce_shipping_zones (
+  zone_id bigint(20) unsigned NOT NULL auto_increment,
+  zone_name varchar(200) NOT NULL,
+  zone_order bigint(20) unsigned NOT NULL,
+  PRIMARY KEY  (zone_id)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_shipping_zone_locations' already exists for query 
+CREATE TABLE wp_woocommerce_shipping_zone_locations (
+  location_id bigint(20) unsigned NOT NULL auto_increment,
+  zone_id bigint(20) unsigned NOT NULL,
+  location_code varchar(200) NOT NULL,
+  location_type varchar(40) NOT NULL,
+  PRIMARY KEY  (location_id),
+  KEY zone_id (zone_id),
+  KEY location_type_code (location_type(10),location_code(20))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_shipping_zone_methods' already exists for query 
+CREATE TABLE wp_woocommerce_shipping_zone_methods (
+  zone_id bigint(20) unsigned NOT NULL,
+  instance_id bigint(20) unsigned NOT NULL auto_increment,
+  method_id varchar(200) NOT NULL,
+  method_order bigint(20) unsigned NOT NULL,
+  is_enabled tinyint(1) NOT NULL DEFAULT '1',
+  PRIMARY KEY  (instance_id)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_payment_tokens' already exists for query 
+CREATE TABLE wp_woocommerce_payment_tokens (
+  token_id bigint(20) unsigned NOT NULL auto_increment,
+  gateway_id varchar(200) NOT NULL,
+  token text NOT NULL,
+  user_id bigint(20) unsigned NOT NULL DEFAULT '0',
+  type varchar(200) NOT NULL,
+  is_default tinyint(1) NOT NULL DEFAULT '0',
+  PRIMARY KEY  (token_id),
+  KEY user_id (user_id)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_payment_tokenmeta' already exists for query 
+CREATE TABLE wp_woocommerce_payment_tokenmeta (
+  meta_id bigint(20) unsigned NOT NULL auto_increment,
+  payment_token_id bigint(20) unsigned NOT NULL,
+  meta_key varchar(255) NULL,
+  meta_value longtext NULL,
+  PRIMARY KEY  (meta_id),
+  KEY payment_token_id (payment_token_id),
+  KEY meta_key (meta_key(32))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_woocommerce_log' already exists for query 
+CREATE TABLE wp_woocommerce_log (
+  log_id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  timestamp datetime NOT NULL,
+  level smallint(4) NOT NULL,
+  source varchar(200) NOT NULL,
+  message longtext NOT NULL,
+  context longtext NULL,
+  PRIMARY KEY (log_id),
+  KEY level (level)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_webhooks' already exists for query 
+CREATE TABLE wp_wc_webhooks (
+  webhook_id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  status varchar(200) NOT NULL,
+  name text NOT NULL,
+  user_id bigint(20) unsigned NOT NULL,
+  delivery_url text NOT NULL,
+  secret text NOT NULL,
+  topic varchar(200) NOT NULL,
+  date_created datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  date_created_gmt datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  date_modified datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  date_modified_gmt datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  api_version smallint(4) NOT NULL,
+  failure_count smallint(10) NOT NULL DEFAULT '0',
+  pending_delivery tinyint(1) NOT NULL DEFAULT '0',
+  PRIMARY KEY  (webhook_id),
+  KEY user_id (user_id)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_download_log' already exists for query 
+CREATE TABLE wp_wc_download_log (
+  download_log_id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  timestamp datetime NOT NULL,
+  permission_id bigint(20) unsigned NOT NULL,
+  user_id bigint(20) unsigned NULL,
+  user_ip_address varchar(100) NULL DEFAULT '',
+  PRIMARY KEY  (download_log_id),
+  KEY permission_id (permission_id),
+  KEY timestamp (timestamp)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_product_meta_lookup' already exists for query 
+CREATE TABLE wp_wc_product_meta_lookup (
+  `product_id` bigint(20) NOT NULL,
+  `sku` varchar(100) NULL default '',
+  `global_unique_id` varchar(100) NULL default '',
+  `virtual` tinyint(1) NULL default 0,
+  `downloadable` tinyint(1) NULL default 0,
+  `min_price` decimal(19,4) NULL default NULL,
+  `max_price` decimal(19,4) NULL default NULL,
+  `onsale` tinyint(1) NULL default 0,
+  `stock_quantity` double NULL default NULL,
+  `stock_status` varchar(100) NULL default 'instock',
+  `rating_count` bigint(20) NULL default 0,
+  `average_rating` decimal(3,2) NULL default 0.00,
+  `total_sales` bigint(20) NULL default 0,
+  `tax_status` varchar(100) NULL default 'taxable',
+  `tax_class` varchar(100) NULL default '',
+  PRIMARY KEY  (`product_id`),
+  KEY `virtual` (`virtual`),
+  KEY `downloadable` (`downloadable`),
+  KEY `stock_status` (`stock_status`),
+  KEY `stock_quantity` (`stock_quantity`),
+  KEY `onsale` (`onsale`),
+  KEY min_max_price (`min_price`, `max_price`),
+  KEY sku (sku(50))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_tax_rate_classes' already exists for query 
+CREATE TABLE wp_wc_tax_rate_classes (
+  tax_rate_class_id bigint(20) unsigned NOT NULL auto_increment,
+  name varchar(200) NOT NULL DEFAULT '',
+  slug varchar(200) NOT NULL DEFAULT '',
+  PRIMARY KEY  (tax_rate_class_id),
+  UNIQUE KEY slug (slug(191))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_reserved_stock' already exists for query 
+CREATE TABLE wp_wc_reserved_stock (
+	`order_id` bigint(20) NOT NULL,
+	`product_id` bigint(20) NOT NULL,
+	`stock_quantity` double NOT NULL DEFAULT 0,
+	`timestamp` datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+	`expires` datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+	PRIMARY KEY  (`order_id`, `product_id`)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_rate_limits' already exists for query 
+CREATE TABLE wp_wc_rate_limits (
+  rate_limit_id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  rate_limit_key varchar(200) NOT NULL,
+  rate_limit_expiry bigint(20) unsigned NOT NULL,
+  rate_limit_remaining smallint(10) NOT NULL DEFAULT '0',
+  PRIMARY KEY  (rate_limit_id),
+  UNIQUE KEY rate_limit_key (rate_limit_key(191))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_product_attributes_lookup' already exists for query 
+CREATE TABLE wp_wc_product_attributes_lookup (
+ product_id bigint(20) NOT NULL,
+ product_or_parent_id bigint(20) NOT NULL,
+ taxonomy varchar(32) NOT NULL,
+ term_id bigint(20) NOT NULL,
+ is_variation_attribute tinyint(1) NOT NULL,
+ in_stock tinyint(1) NOT NULL,
+ INDEX is_variation_attribute_term_id (is_variation_attribute, term_id),
+ PRIMARY KEY  ( `product_or_parent_id`, `term_id`, `product_id`, `taxonomy` )
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_product_download_directories' already exists for query 
+CREATE TABLE wp_wc_product_download_directories (
+	url_id bigint(20) unsigned NOT NULL auto_increment,
+	url varchar(256) NOT NULL,
+	enabled tinyint(1) NOT NULL DEFAULT 0,
+	PRIMARY KEY (url_id),
+	KEY url (url(191))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_order_stats' already exists for query 
+CREATE TABLE wp_wc_order_stats (
+	order_id bigint(20) unsigned NOT NULL,
+	parent_id bigint(20) unsigned DEFAULT 0 NOT NULL,
+	date_created datetime DEFAULT '0000-00-00 00:00:00' NOT NULL,
+	date_created_gmt datetime DEFAULT '0000-00-00 00:00:00' NOT NULL,
+	date_paid datetime DEFAULT '0000-00-00 00:00:00',
+	date_completed datetime DEFAULT '0000-00-00 00:00:00',
+	num_items_sold int(11) DEFAULT 0 NOT NULL,
+	total_sales double DEFAULT 0 NOT NULL,
+	tax_total double DEFAULT 0 NOT NULL,
+	shipping_total double DEFAULT 0 NOT NULL,
+	net_total double DEFAULT 0 NOT NULL,
+	returning_customer tinyint(1) DEFAULT NULL,
+	status varchar(200) NOT NULL,
+	customer_id bigint(20) unsigned NOT NULL,
+	PRIMARY KEY (order_id),
+	KEY date_created (date_created),
+	KEY customer_id (customer_id),
+	KEY status (status(191))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_order_product_lookup' already exists for query 
+CREATE TABLE wp_wc_order_product_lookup (
+	order_item_id bigint(20) unsigned NOT NULL,
+	order_id bigint(20) unsigned NOT NULL,
+	product_id bigint(20) unsigned NOT NULL,
+	variation_id bigint(20) unsigned NOT NULL,
+	customer_id bigint(20) unsigned NULL,
+	date_created datetime DEFAULT '0000-00-00 00:00:00' NOT NULL,
+	product_qty int(11) NOT NULL,
+	product_net_revenue double DEFAULT 0 NOT NULL,
+	product_gross_revenue double DEFAULT 0 NOT NULL,
+	coupon_amount double DEFAULT 0 NOT NULL,
+	tax_amount double DEFAULT 0 NOT NULL,
+	shipping_amount double DEFAULT 0 NOT NULL,
+	shipping_tax_amount double DEFAULT 0 NOT NULL,
+	PRIMARY KEY  (order_item_id),
+	KEY order_id (order_id),
+	KEY product_id (product_id),
+	KEY customer_id (customer_id),
+	KEY date_created (date_created)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_order_tax_lookup' already exists for query 
+CREATE TABLE wp_wc_order_tax_lookup (
+	order_id bigint(20) unsigned NOT NULL,
+	tax_rate_id bigint(20) unsigned NOT NULL,
+	date_created datetime DEFAULT '0000-00-00 00:00:00' NOT NULL,
+	shipping_tax double DEFAULT 0 NOT NULL,
+	order_tax double DEFAULT 0 NOT NULL,
+	total_tax double DEFAULT 0 NOT NULL,
+	PRIMARY KEY (order_id, tax_rate_id),
+	KEY tax_rate_id (tax_rate_id),
+	KEY date_created (date_created)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_order_coupon_lookup' already exists for query 
+CREATE TABLE wp_wc_order_coupon_lookup (
+	order_id bigint(20) unsigned NOT NULL,
+	coupon_id bigint(20) NOT NULL,
+	date_created datetime DEFAULT '0000-00-00 00:00:00' NOT NULL,
+	discount_amount double DEFAULT 0 NOT NULL,
+	PRIMARY KEY (order_id, coupon_id),
+	KEY coupon_id (coupon_id),
+	KEY date_created (date_created)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_admin_notes' already exists for query 
+CREATE TABLE wp_wc_admin_notes (
+	note_id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+	name varchar(255) NOT NULL,
+	type varchar(20) NOT NULL,
+	locale varchar(20) NOT NULL,
+	title longtext NOT NULL,
+	content longtext NOT NULL,
+	content_data longtext NULL default null,
+	status varchar(200) NOT NULL,
+	source varchar(200) NOT NULL,
+	date_created datetime NOT NULL default '0000-00-00 00:00:00',
+	date_reminder datetime NULL default null,
+	is_snoozable tinyint(1) DEFAULT 0 NOT NULL,
+	layout varchar(20) DEFAULT '' NOT NULL,
+	image varchar(200) NULL DEFAULT NULL,
+	is_deleted tinyint(1) DEFAULT 0 NOT NULL,
+	is_read tinyint(1) DEFAULT 0 NOT NULL,
+	icon varchar(200) NOT NULL default 'info',
+	PRIMARY KEY (note_id)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_admin_note_actions' already exists for query 
+CREATE TABLE wp_wc_admin_note_actions (
+	action_id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+	note_id bigint(20) unsigned NOT NULL,
+	name varchar(255) NOT NULL,
+	label varchar(255) NOT NULL,
+	query longtext NOT NULL,
+	status varchar(255) NOT NULL,
+	actioned_text varchar(255) NOT NULL,
+	nonce_action varchar(255) NULL DEFAULT NULL,
+	nonce_name varchar(255) NULL DEFAULT NULL,
+	PRIMARY KEY (action_id),
+	KEY note_id (note_id)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_customer_lookup' already exists for query 
+CREATE TABLE wp_wc_customer_lookup (
+	customer_id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+	user_id bigint(20) unsigned DEFAULT NULL,
+	username varchar(60) DEFAULT '' NOT NULL,
+	first_name varchar(255) NOT NULL,
+	last_name varchar(255) NOT NULL,
+	email varchar(100) NULL default NULL,
+	date_last_active timestamp NULL default null,
+	date_registered timestamp NULL default null,
+	country char(2) DEFAULT '' NOT NULL,
+	postcode varchar(20) DEFAULT '' NOT NULL,
+	city varchar(100) DEFAULT '' NOT NULL,
+	state varchar(100) DEFAULT '' NOT NULL,
+	PRIMARY KEY (customer_id),
+	UNIQUE KEY user_id (user_id),
+	KEY email (email)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_category_lookup' already exists for query 
+CREATE TABLE wp_wc_category_lookup (
+	category_tree_id bigint(20) unsigned NOT NULL,
+	category_id bigint(20) unsigned NOT NULL,
+	PRIMARY KEY (category_tree_id,category_id)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:50 UTC] WordPress database error Table 'wp_wc_orders' already exists for query 
+
+CREATE TABLE wp_wc_orders (
+	id bigint(20) unsigned,
+	status varchar(20) null,
+	currency varchar(10) null,
+	type varchar(20) null,
+	tax_amount decimal(26,8) null,
+	total_amount decimal(26,8) null,
+	customer_id bigint(20) unsigned null,
+	billing_email varchar(320) null,
+	date_created_gmt datetime null,
+	date_updated_gmt datetime null,
+	parent_order_id bigint(20) unsigned null,
+	payment_method varchar(100) null,
+	payment_method_title text null,
+	transaction_id varchar(100) null,
+	ip_address varchar(100) null,
+	user_agent text null,
+	customer_note text null,
+	PRIMARY KEY (id),
+	KEY status (status),
+	KEY date_created (date_created_gmt),
+	KEY customer_id_billing_email (customer_id, billing_email(171)),
+	KEY billing_email (billing_email(191)),
+	KEY type_status_date (type, status, date_created_gmt),
+	KEY parent_order_id (parent_order_id),
+	KEY date_updated (date_updated_gmt)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:51 UTC] WordPress database error Table 'wp_wc_order_addresses' already exists for query 
+CREATE TABLE wp_wc_order_addresses (
+	id bigint(20) unsigned auto_increment primary key,
+	order_id bigint(20) unsigned NOT NULL,
+	address_type varchar(20) null,
+	first_name text null,
+	last_name text null,
+	company text null,
+	address_1 text null,
+	address_2 text null,
+	city text null,
+	state text null,
+	postcode text null,
+	country text null,
+	email varchar(320) null,
+	phone varchar(100) null,
+	KEY order_id (order_id),
+	UNIQUE KEY address_type_order_id (address_type, order_id),
+	KEY email (email(191)),
+	KEY phone (phone)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:51 UTC] WordPress database error Table 'wp_wc_order_operational_data' already exists for query 
+CREATE TABLE wp_wc_order_operational_data (
+	id bigint(20) unsigned auto_increment primary key,
+	order_id bigint(20) unsigned NULL,
+	created_via varchar(100) NULL,
+	woocommerce_version varchar(20) NULL,
+	prices_include_tax tinyint(1) NULL,
+	coupon_usages_are_counted tinyint(1) NULL,
+	download_permission_granted tinyint(1) NULL,
+	cart_hash varchar(100) NULL,
+	new_order_email_sent tinyint(1) NULL,
+	order_key varchar(100) NULL,
+	order_stock_reduced tinyint(1) NULL,
+	date_paid_gmt datetime NULL,
+	date_completed_gmt datetime NULL,
+	shipping_tax_amount decimal(26,8) NULL,
+	shipping_total_amount decimal(26,8) NULL,
+	discount_tax_amount decimal(26,8) NULL,
+	discount_total_amount decimal(26,8) NULL,
+	recorded_sales tinyint(1) NULL,
+	UNIQUE KEY order_id (order_id),
+	KEY order_key (order_key)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:51 UTC] WordPress database error Table 'wp_wc_orders_meta' already exists for query 
+CREATE TABLE wp_wc_orders_meta (
+	id bigint(20) unsigned auto_increment primary key,
+	order_id bigint(20) unsigned null,
+	meta_key varchar(255),
+	meta_value text null,
+	KEY meta_key_value (meta_key(100), meta_value(82)),
+	KEY order_id_meta_key_meta_value (order_id, meta_key(100), meta_value(82))
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables, dbDelta
+[27-Jan-2025 21:19:51 UTC] WordPress database error Duplicate key name 'woo_idx_comment_type' for query ALTER TABLE wp_comments ADD INDEX woo_idx_comment_type (comment_type) made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_tables
+[27-Jan-2025 21:19:51 UTC] WordPress database error Duplicate entry 'reduced-rate' for key 'slug' for query INSERT INTO `wp_wc_tax_rate_classes` (`name`, `slug`) VALUES ('Reduced rate', 'reduced-rate') made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_options, WC_Tax::create_tax_class
+[27-Jan-2025 21:19:51 UTC] WordPress database error Duplicate entry 'zero-rate' for key 'slug' for query INSERT INTO `wp_wc_tax_rate_classes` (`name`, `slug`) VALUES ('Zero rate', 'zero-rate') made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WC_Install::check_version, WC_Install::install, WC_Install::install_core, WC_Install::create_options, WC_Tax::create_tax_class
+[27-Jan-2025 21:19:55 UTC] Erreur d’événement de replanification de tâche pour le crochet jetpack_clean_nonces. Code d’erreur : could_not_set. Message d’erreur : La liste des évènements planifiés n’a pas pu être sauvegardée.. Données : {"schedule":"hourly","args":[],"interval":3600}
+[27-Jan-2025 21:19:55 UTC] Erreur d’événement de déplanification de tâche pour le crochet jetpack_clean_nonces. Code d’erreur : could_not_set. Message d’erreur : La liste des évènements planifiés n’a pas pu être sauvegardée.. Données : {"schedule":"hourly","args":[],"interval":3600}
+[27-Jan-2025 21:19:55 UTC] Erreur d’événement de replanification de tâche pour le crochet jetpack_v2_heartbeat. Code d’erreur : could_not_set. Message d’erreur : La liste des évènements planifiés n’a pas pu être sauvegardée.. Données : {"schedule":"daily","args":[],"interval":86400}
+[27-Jan-2025 21:19:55 UTC] Erreur d’événement de déplanification de tâche pour le crochet jetpack_v2_heartbeat. Code d’erreur : could_not_set. Message d’erreur : La liste des évènements planifiés n’a pas pu être sauvegardée.. Données : {"schedule":"daily","args":[],"interval":86400}
+[27-Jan-2025 21:19:55 UTC] Erreur d’événement de replanification de tâche pour le crochet wc_admin_daily. Code d’erreur : could_not_set. Message d’erreur : La liste des évènements planifiés n’a pas pu être sauvegardée.. Données : {"schedule":"daily","args":[],"interval":86400}
+[27-Jan-2025 21:19:55 UTC] Erreur d’événement de déplanification de tâche pour le crochet wc_admin_daily. Code d’erreur : could_not_set. Message d’erreur : La liste des évènements planifiés n’a pas pu être sauvegardée.. Données : {"schedule":"daily","args":[],"interval":86400}
+[27-Jan-2025 21:26:52 UTC] PHP Warning:  Array to string conversion in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-includes\formatting.php on line 1096
+[27-Jan-2025 21:27:14 UTC] PHP Warning:  Array to string conversion in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-includes\formatting.php on line 1096
+[27-Jan-2025 21:29:25 UTC] PHP Warning:  Undefined variable $qsid in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\child-theme-configurator\includes\classes\CSS.php on line 958
+[27-Jan-2025 21:29:25 UTC] PHP Warning:  Undefined variable $qsid in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\child-theme-configurator\includes\classes\CSS.php on line 960
+[27-Jan-2025 21:29:25 UTC] PHP Warning:  Undefined variable $qsid in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\child-theme-configurator\includes\classes\CSS.php on line 967
+[27-Jan-2025 21:29:25 UTC] PHP Warning:  Undefined variable $qsid in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\child-theme-configurator\includes\classes\CSS.php on line 968
+[27-Jan-2025 21:29:25 UTC] PHP Warning:  Undefined variable $qsid in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\child-theme-configurator\includes\classes\CSS.php on line 971
+[27-Jan-2025 22:07:40 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:07:40 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:10:16 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:10:16 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:10:16 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:10:16 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:10:25 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:10:25 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:10:58 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:10:58 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:17 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:17 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:19 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:19 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:39 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:39 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:43 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:43 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:44 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:44 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:45 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:45 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:47 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:47 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:47 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:47 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:49 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:49 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:50 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:50 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:51 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:51 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:54 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:54 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:58 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:58 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:11:59 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:11:59 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:12:03 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:12:03 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:12:11 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:12:11 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:12:15 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:12:15 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:12:38 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:12:38 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:12:45 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:12:45 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:13:09 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:13:09 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:13:49 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:13:49 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:14:57 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:14:57 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:15:46 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1988
+[27-Jan-2025 22:15:46 UTC] PHP Warning:  Attempt to read property "post_status" on null in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\elementor\core\base\document.php on line 1997
+[27-Jan-2025 22:24:34 UTC] [Image Optimizer]: info in ImageOptimization\Modules\Core\Components\Migrations->run_migration(): The migration `fix_optimized_size_keys` successfully executed.
+[27-Jan-2025 22:24:40 UTC] [Image Optimizer]: info in ImageOptimization\Modules\Core\Components\Migrations->run_migration(): The migration `fix_mime_type` successfully executed.
+[27-Jan-2025 22:25:41 UTC] [Image Optimizer]: info in ImageOptimization\Modules\Core\Components\Migrations->run_migration(): The migration `fix_avif_with_zero_dimensions` successfully executed.
+[27-Jan-2025 23:27:59 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[27-Jan-2025 23:33:16 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[27-Jan-2025 23:53:10 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[27-Jan-2025 23:53:17 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[27-Jan-2025 23:53:26 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[27-Jan-2025 23:53:27 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[27-Jan-2025 23:54:25 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 00:13:39 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 00:34:29 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 00:34:35 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 00:45:15 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 00:48:24 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:08:34 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:35:56 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:35:58 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:40:31 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:42:52 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:43:44 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:45:22 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:45:35 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:46:43 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:51:18 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:52:02 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:52:23 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 01:55:33 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:01:18 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:02:08 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:03:02 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:04:14 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:11:11 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:11:24 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:11:55 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:12:44 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:13:01 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:13:35 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:13:48 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:17:23 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:17:46 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:18:20 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:20:53 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:21:28 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:23:35 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:29:11 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:31:15 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:31:58 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:33:34 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:33:58 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:35:52 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:37:28 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:37:28 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:37:28 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:37:28 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:38:22 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:38:22 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:38:22 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:38:22 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:39:07 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:39:20 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 02:40:08 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:40:08 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:40:08 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:40:08 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:43:20 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:43:20 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:43:20 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:43:20 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:48:34 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:48:34 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:48:34 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:48:34 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:48:59 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:48:59 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:48:59 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:48:59 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:50:43 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:50:43 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:50:43 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:50:43 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:54:03 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:54:03 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:54:03 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:54:03 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:57:54 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:57:54 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:57:54 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:57:54 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:58:44 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:58:44 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 02:58:44 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 02:58:44 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:01:21 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:08:10 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:08:10 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:08:10 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:08:10 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:10:39 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:10:39 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:10:39 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:10:39 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:12:28 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:12:28 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:12:28 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:12:28 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:13:52 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:13:52 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:13:52 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:13:52 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:26:12 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:26:25 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:26:39 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:26:46 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:26:55 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:27:00 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:27:06 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 03:27:11 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 03:27:17 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:27:22 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:27:29 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:27:33 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:27:40 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 03:27:44 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:27:49 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:28:03 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:28:06 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:28:15 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:28:18 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:28:25 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:28:28 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:29:04 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:29:13 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:29:46 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:29:46 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:29:46 UTC] PHP Warning:  Attempt to read property "term_id" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 137
+[28-Jan-2025 03:29:46 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\plugins\royal-elementor-addons\includes\controls\wpr-ajax-select2\wpr-control-ajax-select2-api.php on line 138
+[28-Jan-2025 03:33:38 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:34:27 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:37:38 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:40:59 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:41:55 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:48:18 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:48:29 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:48:42 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:48:48 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:49:01 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:49:06 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:49:09 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:49:14 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 03:57:55 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 04:37:02 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 04:37:11 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 04:45:27 UTC] PHP Warning:  Undefined variable $gutenberg_css in C:\Users\Charl\Local Sites\simple-vintage\app\public\wp-content\themes\oceanwp\inc\third\class-gutenberg.php on line 60
+[28-Jan-2025 04:53:32 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 04:53:48 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 04:53:53 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 04:53:58 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 04:54:03 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 04:54:07 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
+[28-Jan-2025 04:54:13 UTC] [Image Optimizer]: info in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: User is not connected
